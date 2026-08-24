@@ -15,7 +15,7 @@ V2.01 is the repaired distribution release of BootFlowOS V2. The installed opera
 - Regenerated the repository metadata and signatures used by the final installer image.
 - Rebuilt the SquashFS and ISO checksum metadata after the repairs.
 
-The idempotent codename correction used during the repair is published at [`build/patches/apply_codename_fix.py`](build/patches/apply_codename_fix.py). Final release metadata is under [`build/metadata`](build/metadata).
+The idempotent codename correction used during the repair is published at [`build/patches/apply_codename_fix.py`](https://github.com/BootFlowOS/BootFlowOS-V2.01/blob/main/build/patches/apply_codename_fix.py). Final release metadata is under [`build/metadata`](https://github.com/BootFlowOS/BootFlowOS-V2.01/tree/main/build/metadata).
 
 ## Verification record
 
@@ -39,4 +39,4 @@ Bytes:    7950565376
 SHA-256:  94e12b2b21971922a36333746c66d44e4a89d1350e76dcb912733e1754af1782
 ```
 
-See [DOWNLOAD.md](DOWNLOAD.md) for multipart download and reconstruction instructions.
+See the [download and reconstruction instructions](https://github.com/BootFlowOS/BootFlowOS-V2.01/blob/main/DOWNLOAD.md) for multipart download and reconstruction steps.
