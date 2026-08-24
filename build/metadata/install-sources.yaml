@@ -1,0 +1,11 @@
+- default: true
+  description:
+    en: BootFlow OS V2
+  id: ubuntu-desktop-minimal
+  locale_support: none
+  name:
+    en: BootFlow OS V2
+  path: minimal.squashfs
+  size: 16969482240
+  type: fsimage-layered
+  variant: desktop

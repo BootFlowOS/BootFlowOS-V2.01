@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=BootFlow Desktop Widgets
+Comment=Start the BootFlow system-monitor and weather widgets
+Exec=/usr/local/bin/bootflow-widgets
+TryExec=/usr/local/bin/bootflow-widgets
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=5

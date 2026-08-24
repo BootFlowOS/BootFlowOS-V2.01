@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=BootFlow Planner Alerts
+Comment=BootFlow appointment and task notifications
+Exec=/usr/local/share/bootflow-widgets/planner-daemon.py
+Icon=bootflow-logo
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=12
+OnlyShowIn=GNOME;Ubuntu;

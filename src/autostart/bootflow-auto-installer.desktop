@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=BootFlow OS Installer
+Comment=Automatically start the BootFlow installer
+Exec=/usr/local/bin/bootflow-auto-installer
+TryExec=/usr/local/bin/bootflow-auto-installer
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=3
+OnlyShowIn=GNOME;

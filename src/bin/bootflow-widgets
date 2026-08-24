@@ -1,0 +1,5 @@
+#!/bin/bash
+
+sleep 8
+pkill -x conky 2>/dev/null || true
+exec conky --daemonize --config=/etc/bootflow-widgets/conky.conf

@@ -1,0 +1,12 @@
+PRETTY_NAME="BootFlow OS V2 (Cubic 2026-08-22 21:49)"
+NAME="BootFlow OS"
+VERSION_ID="2.0"
+VERSION="2.0"
+VERSION_CODENAME=resolute
+ID=bootflow
+ID_LIKE="ubuntu debian"
+LOGO=bootflow-logo
+HOME_URL="https://github.com/BootFlowOS"
+SUPPORT_URL="https://github.com/BootFlowOS/BootFlowOS_V1/issues"
+BUG_REPORT_URL="https://github.com/BootFlowOS/BootFlowOS_V1/issues"
+UBUNTU_CODENAME=resolute

@@ -1,0 +1,17 @@
+#!/bin/bash
+
+if ! grep -qw 'bootflow-install' /proc/cmdline; then
+    exit 0
+fi
+
+sleep 8
+
+for attempt in $(seq 1 30); do
+    if snap services ubuntu-desktop-bootstrap 2>/dev/null | grep -q active; then
+        break
+    fi
+
+    sleep 2
+done
+
+exec snap run ubuntu-desktop-bootstrap --try-or-install

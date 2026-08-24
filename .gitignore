@@ -1,0 +1,28 @@
+# Bootable images and generated files
+*.iso
+*.img
+*.qcow2
+*.squashfs
+*.part-*
+
+# Extracted build trees and package repositories
+custom-root/
+custom-disk/
+diagnostics/
+github-release*/
+*.deb
+
+# Private keys and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+secring.*
+private-keys-v1.d/
+.env
+
+# Caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
